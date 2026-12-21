@@ -1,11 +1,11 @@
 # GitHub Actions CI/CD Starter Templates
 
-Clean, minimal workflow files you can drop into `.github/workflows/` for Node.js and Python projects without over-engineered boilerplate.
+Clean, minimal workflow files you can copy into your project's `.github/workflows/` folder for Node.js and Python without over-engineered boilerplate.
 
-## Included Workflows
+## Included Templates
 
-- `.github/workflows/ci-node.yml` — Install with `npm ci`, run tests, and build.
-- `.github/workflows/ci-python.yml` — Set up Python 3.12, install dependencies, and run `unittest`/`pytest`.
+- `templates/ci-node.yml` — Install with `npm ci`, run tests, and build.
+- `templates/ci-python.yml` — Set up Python 3.12, install dependencies, and run `unittest`/`pytest`.
 
 ## Companion Guide
 
